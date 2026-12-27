@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="robots" content="noindex">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171715">
+  <title>ORA — Onda One. Sound, with feeling.</title>
+  <meta name="description" content="Sound, with feeling. Meet Onda One: ceramic, knitted sound, and a little light. An interactive ORA product launch and concept store.">
+  <link rel="canonical" href="https://georgio-aa.github.io/motion-lab/preview/11-ecommerce/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%23171715'/%3E%3Ccircle cx='32' cy='32' r='18' fill='none' stroke='%23f49166' stroke-width='3'/%3E%3C/svg%3E">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Georgio Abi Aad · Motion Lab">
+  <meta property="og:title" content="ORA — Onda One. Sound, with feeling.">
+  <meta property="og:description" content="A sculpted speaker. A living soundscape. An original interactive product launch and concept store.">
+  <meta property="og:url" content="https://georgio-aa.github.io/motion-lab/preview/11-ecommerce/">
+  <meta property="og:image" content="https://georgio-aa.github.io/motion-lab/preview/og/11-ecommerce.jpg">
+  <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="ORA — Onda One. Sound, with feeling.">
+  <meta name="twitter:description" content="An original sculptural speaker and interactive concept store.">
+  <meta name="twitter:image" content="https://georgio-aa.github.io/motion-lab/preview/og/11-ecommerce.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../shared/base.css"><link rel="stylesheet" href="../shared/transition.css"><link rel="stylesheet" href="style.css">
+  <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.169.0/examples/jsm/"}}</script>
+  <script type="module" src="../shared/transition.js"></script>
+</head>
+<body data-finish="clay" class="webgl-fallback">
+  <a class="skip-link" href="#craft">Skip to product details</a>
+  <header class="site-header">
+    <div class="header-brand"><a class="back-to-hub header-back" href="../index.html">← All demos</a><a class="wordmark" href="#product" aria-label="ORA home">ora<span>®</span></a></div>
+    <nav aria-label="Main navigation"><a href="#craft">The thinking</a><a href="#details">The details</a><a href="#finish">Make it yours</a></nav>
+    <button class="bag-button" id="open-bag" aria-label="Open bag, 0 items" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l1 13H4L5 8Z"/><path d="M8 8V6a4 4 0 0 1 8 0v2"/></svg><span id="bag-count">0</span></button>
+  </header>
+  <main>
+    <section class="hero" id="product" aria-labelledby="hero-title">
+      <div class="stage-light" aria-hidden="true"></div>
+      <div class="hero-topline"><span>ORA / LISTENING OBJECTS</span><span>ONDA ONE — 001</span><span class="concept-tag">Concept store · No real orders</span></div>
+      <h1 id="hero-title"><span class="headline-back"><span>Sound,</span></span> <span class="headline-front"><span>with feeling.</span></span></h1>
+      <div class="visual-rig" id="visual-rig" aria-hidden="true"><div class="static-product"><img src="speaker.svg" alt="" width="600" height="680"></div><canvas id="product-canvas"></canvas></div>
+      <div class="drag-surface" id="hero-drag" role="group" tabindex="0" aria-label="Onda One 3D view. Drag horizontally or use left and right arrow keys to rotate."></div>
+      <div class="hero-side"><span class="tiny-cross">+</span><p>Not another device.<br>A reason to listen.</p><span class="side-rule"></span><span>DESIGNED TO BE FELT.</span></div>
+      <div class="hero-bottom">
+        <div class="hero-description"><span class="eyebrow">MEET ONDA ONE</span><p>Room-filling sound.<br>A form worth making room for.</p><span class="rotation-note">↔ Drag the object to explore</span></div>
+        <fieldset class="finish-picker hero-finishes"><legend>Finish / <span data-finish-name>Clay</span></legend><div class="swatches">
+          <button class="swatch selected" data-finish="clay" style="--swatch:#df825d" aria-label="Clay finish" aria-pressed="true"></button>
+          <button class="swatch" data-finish="moss" style="--swatch:#85977b" aria-label="Moss finish" aria-pressed="false"></button>
+          <button class="swatch" data-finish="bone" style="--swatch:#e5dfd1" aria-label="Bone finish" aria-pressed="false"></button>
+          <button class="swatch" data-finish="ink" style="--swatch:#545d6a" aria-label="Ink finish" aria-pressed="false"></button>
+        </div></fieldset>
+        <div class="hero-actions"><button class="sample-button magnetic" id="sample-button" aria-pressed="false"><span class="play-symbol" aria-hidden="true">▶</span><span id="sample-label">Play a sample</span><span class="equalizer" aria-hidden="true"><i></i><i></i><i></i><i></i></span></button><div class="hero-buy"><span>$289 <small>USD</small></span><button class="text-button" data-add>Add to bag <span aria-hidden="true">↗</span></button></div><span class="audio-note" id="audio-note" role="status">An original soundscape. Best with headphones.</span></div>
+      </div>
+      <a class="scroll-cue" href="#craft"><span>SCROLL TO FEEL IT</span><span aria-hidden="true">↓</span></a>
+    </section>
+    <div class="manifesto-strip"><span>A little less noise.</span><span class="strip-star" aria-hidden="true">✳</span><span>A lot more presence.</span><span class="strip-star" aria-hidden="true">✳</span><span>Sound is a feeling.</span></div>
+    <section class="craft" id="craft" aria-labelledby="craft-title">
+      <div class="story-viewport" id="story-viewport">
+        <div class="story-light" aria-hidden="true"></div>
+        <div class="story-top"><span class="eyebrow">01 / THE ANATOMY OF FEELING</span><span class="story-chapter" id="story-chapter">01 — Every layer matters</span></div>
+        <div class="story-copy assembly-copy"><h2 id="craft-title">Nothing here<br> <em>by accident.</em></h2><p>Six considered parts.<br>One beautifully simple idea.</p></div>
+        <div class="story-copy room-copy"><span class="eyebrow">02 / A PLACE IN YOUR EVERYDAY</span><h2>Your room.<br> <em>Its rhythm.</em></h2><p>From the first light to the last track.<br>Always the right kind of company.</p></div>
+        <div id="story-slot"></div>
+        <svg class="callout-lines" id="callout-lines" aria-hidden="true"><g><path/><path/><path/><path/><path/><path/></g></svg>
+        <div class="callouts" id="callouts">
+          <div class="callout" data-part="dial"><span>01</span><div><h3>A ritual, machined.</h3><p>Knurled aluminium dial</p></div></div>
+          <div class="callout" data-part="shell"><span>02</span><div><h3>Made to be touched.</h3><p>Glazed ceramic shoulders</p></div></div>
+          <div class="callout" data-part="fabric"><span>03</span><div><h3>Soft on the outside.</h3><p>Seamless acoustic knit</p></div></div>
+          <div class="callout" data-part="driver"><span>04</span><div><h3>Power at its heart.</h3><p>Full-range cone + magnet</p></div></div>
+          <div class="callout" data-part="radiator"><span>05</span><div><h3>Depth without size.</h3><p>Suspended passive radiator</p></div></div>
+          <div class="callout" data-part="battery"><span>06</span><div><h3>Leave the cable behind.</h3><p>Rechargeable battery pack</p></div></div>
+        </div>
+        <div class="time-display"><span id="room-time">07:00</span><span id="room-period">MORNING LIGHT</span><div class="time-track"><i id="time-progress"></i></div><span>SCROLL THROUGH THE DAY</span></div>
+        <div class="story-bottom"><span>ONDA ONE / A STUDY IN SOUND</span><div class="story-progress"><i id="story-progress"></i></div><span id="story-phase">SCROLL TO OPEN</span></div>
+      </div>
+    </section>
+    <section class="specs" id="details" aria-labelledby="specs-title">
+      <div class="section-heading"><span class="eyebrow">03 / LESS, BUT BETTER</span><h2 id="specs-title">Small object.<br> <em>Big atmosphere.</em></h2><p>The numbers tell part of the story.<br>Your ears tell the rest.</p></div>
+      <div class="spec-grid">
+        <div class="spec"><div><span class="count" data-count="360">360</span><sup>°</sup></div><h3>No wrong seat.</h3><p>Full-range sound in every direction.</p><span class="spec-drawing radial-drawing" aria-hidden="true"></span></div>
+        <div class="spec"><div><span class="count" data-count="24">24</span><sup>h</sup></div><h3>Stay a little longer.</h3><p>Listening that outlasts your playlist.</p><span class="spec-drawing battery-drawing" aria-hidden="true"><i></i><i></i><i></i><i></i></span></div>
+        <div class="spec"><div><span class="count" data-count="40">40</span><sup>W</sup></div><h3>Quietly powerful.</h3><p>A rich low end. Beautifully clear highs.</p><span class="spec-drawing wave-drawing" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></div>
+      </div>
+      <div class="detail-row"><span>Bluetooth 5.3 + USB-C audio</span><span>Ø 160 × 210 mm</span><span>1.8 kg of considered design</span><span>All specifications are illustrative.</span></div>
+    </section>
+    <section class="finish-section" id="finish" aria-labelledby="finish-title">
+      <div class="finish-art" aria-hidden="true"><span class="finish-orbit"></span><img src="speaker.svg" alt="" width="600" height="680"><span class="finish-art-label">ONDA ONE<br><b data-finish-name>Clay</b> / 001</span></div>
+      <div class="finish-content"><span class="eyebrow">04 / YOUR KIND OF QUIET</span><h2 id="finish-title">Find your<br> <em>frequency.</em></h2><p>Four finishes. Four moods.<br>One object that feels like you.</p><fieldset class="finish-picker large-picker"><legend>Selected finish / <span data-finish-name>Clay</span></legend><div class="swatches">
+        <button class="swatch selected" data-finish="clay" style="--swatch:#df825d" aria-label="Clay finish" aria-pressed="true"><span>Clay</span></button>
+        <button class="swatch" data-finish="moss" style="--swatch:#85977b" aria-label="Moss finish" aria-pressed="false"><span>Moss</span></button>
+        <button class="swatch" data-finish="bone" style="--swatch:#e5dfd1" aria-label="Bone finish" aria-pressed="false"><span>Bone</span></button>
+        <button class="swatch" data-finish="ink" style="--swatch:#545d6a" aria-label="Ink finish" aria-pressed="false"><span>Ink</span></button>
+      </div></fieldset><button class="primary-button magnetic" data-add>Make room for Onda <span>$289 ↗</span></button><span class="store-note">Concept store. No real orders or payments.</span><div class="rating"><span>★★★★★</span><strong>4.8 / 5</strong><span>48 illustrative reviews</span></div></div>
+    </section>
+    <section class="closing"><span class="eyebrow">THE ART OF PAYING ATTENTION</span><p>Turn it up.<br><em>Slow it down.</em></p><a class="text-button" href="#product">Listen again <span aria-hidden="true">↗</span></a></section>
+  </main>
+  <footer><a class="wordmark" href="#product">ora<span>®</span></a><p>An original product concept by Motion Lab.<br>Prices, reviews, specifications and store policies are illustrative.</p><span>OBJECTS FOR LISTENING.<br>MADE FOR LIVING.</span></footer>
+  <div class="sticky-buy" id="sticky-buy" aria-label="Quick purchase"><div><i class="finish-dot"></i><strong>Onda One</strong><span data-finish-name>Clay</span></div><div><span>$289</span><button class="primary-button" data-add>Add to bag <span aria-hidden="true">↗</span></button></div></div>
+  <dialog id="bag-drawer" aria-labelledby="bag-title">
+    <div class="drawer-head"><span class="eyebrow">GOOD THINGS, CONSIDERED.</span><button class="close-button" id="close-bag" aria-label="Close bag">×</button></div><h2 id="bag-title">Your bag<span>.</span></h2>
+    <div id="bag-empty"><p>A little room for something good.</p><button class="text-button" data-close>Explore Onda One ↗</button></div>
+    <div id="bag-filled" hidden><p class="shipping-message" id="shipping-message"></p><div class="shipping-track"><i id="shipping-progress"></i></div><div id="bag-items"></div><div class="upsell"><div class="upsell-art" aria-hidden="true"></div><div><span class="eyebrow">A PLACE OF ITS OWN</span><h3>The Onda plinth</h3><p>Solid oak. A perfect little stage.</p><button class="text-button" id="add-plinth">Add plinth · $69 +</button></div></div><div class="subtotal"><span>Subtotal</span><strong id="bag-total">$289</strong></div><button class="primary-button checkout" disabled>Checkout disabled <span aria-hidden="true">↗</span></button><p class="store-note">Concept store, checkout disabled.<br>No payments, orders, or personal details collected.</p><button class="text-button" data-close>Keep exploring ↗</button></div>
+  </dialog>
+  <div class="sr-only" id="bag-status" role="status" aria-live="polite"></div><div class="cursor-ring" id="cursor-ring" aria-hidden="true"><span>DRAG</span></div>
+  <noscript><p class="noscript-note">This is a concept store. Enable JavaScript to explore the model, play the soundscape, change finishes and try the demo bag.</p></noscript>
+  <script type="module" src="main.js"></script>
+</body>
+</html>

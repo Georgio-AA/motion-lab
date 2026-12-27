@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en" class="static">
+<head>
+<meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Georgio Abi Aad, full-stack software engineer</title>
+<meta name="description" content="I design, build and ship whole products: web apps, .NET and desktop systems, APIs and delivery. See CrewBay, my Windows app, and eleven interactive demos.">
+<meta name="theme-color" content="#ece7da">
+<!-- The public address is written out here, for readers that run no scripts. release/build.mjs can write another one everywhere at once. -->
+<link rel="canonical" href="https://georgio-aa.github.io/motion-lab/preview/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Georgio Abi Aad · Motion Lab"><meta property="og:locale" content="en_US">
+<meta property="og:title" content="Georgio Abi Aad, full-stack software engineer">
+<meta property="og:description" content="I design, build and ship whole products: web apps, .NET and desktop systems, APIs and delivery. See CrewBay, my Windows app, and eleven interactive demos.">
+<meta property="og:url" content="https://georgio-aa.github.io/motion-lab/preview/">
+<meta property="og:image" content="https://georgio-aa.github.io/motion-lab/preview/og/portfolio.jpg"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The name Georgio Abi Aad beside a drawn brass and steel machine. A magnifying glass over its top floor shows a robot at work in a small night office.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Georgio Abi Aad, full-stack software engineer">
+<meta name="twitter:description" content="I design, build and ship whole products: web apps, .NET and desktop systems, APIs and delivery. See CrewBay, my Windows app, and eleven interactive demos.">
+<meta name="twitter:image" content="https://georgio-aa.github.io/motion-lab/preview/og/portfolio.jpg"><meta name="twitter:image:alt" content="The name Georgio Abi Aad beside a drawn brass and steel machine. A magnifying glass over its top floor shows a robot at work in a small night office.">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://georgio-aa.github.io/motion-lab/preview/#person","name":"Georgio Abi Aad","jobTitle":"Full-Stack Software Engineer","url":"https://georgio-aa.github.io/motion-lab/preview/","image":"https://georgio-aa.github.io/motion-lab/preview/og/portfolio.jpg","sameAs":["https://www.upwork.com/freelancers/~01d09e8e7c1f809bab"],"knowsAbout":["Web development","JavaScript","Node.js","three.js","WebGL","GSAP","C#",".NET","WPF","C/C++","REST APIs","MySQL","MongoDB","Docker","Kubernetes","Azure DevOps"]},{"@type":"ProfessionalService","@id":"https://georgio-aa.github.io/motion-lab/preview/#service","name":"Georgio Abi Aad — Independent Software Engineering","url":"https://georgio-aa.github.io/motion-lab/preview/","image":"https://georgio-aa.github.io/motion-lab/preview/og/portfolio.jpg","description":"Full-stack web apps, .NET and desktop systems, APIs and cloud delivery, with interactive front-ends.","founder":{"@id":"https://georgio-aa.github.io/motion-lab/preview/#person"},"areaServed":"Worldwide","serviceType":["Web application development",".NET and desktop software","Backend and API development","DevOps and CI/CD","Interactive and 3D websites"]}]}</script>
+<link rel="icon" href="/motion-lab/preview/assets/icon-48-qxphk4HZ.png" type="image/png" sizes="48x48"><link rel="icon" href="/motion-lab/preview/assets/icon-light-rHHF-Xhk.svg" type="image/svg+xml" sizes="any">
+<link rel="apple-touch-icon" href="/motion-lab/preview/assets/icon-180-C3i3segc.png">
+<!-- Without scripts the page stays the printed edition. With them it is set for the living one before the first paint. -->
+<link rel="preload" href="./assets/archivo-latin-wdth-normal-DY7AcnAa.woff2" as="font" type="font/woff2" crossorigin>
+<script>{ const q = new URLSearchParams(location.search); if (q.get('q') !== 'static' && (q.has('motion') || !matchMedia('(prefers-reduced-motion: reduce)').matches)) {
+  // The machine stands up out of its drawing on a first visit to the cover: not again in the same tab, not for a link to a place, not on the way back.
+  let first = q.get('opening') === 'film'; try { const seen = sessionStorage.getItem('seen'); sessionStorage.setItem('seen', '1'); first ||= !q.has('opening') && !q.has('quick') && !seen && !location.hash && history.state === null && performance.getEntriesByType('navigation')[0]?.type === 'navigate'; } catch { /* no memory of visits, no opening */ }
+  document.documentElement.className = first ? 'play first' : 'play';
+  // A script that never arrives, or that an old browser cannot read, leaves the printed edition too.
+  addEventListener('error', e => { if (!window.portfolio && (e.target.tagName === 'SCRIPT' || e.error instanceof SyntaxError)) document.documentElement.className = 'static'; }, true); } }</script>
+  <script type="module" crossorigin src="./assets/index-Blir20Uf.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DONaRQQS.css">
+</head>
+<body>
+<a class="skip" href="#crewbay">Skip to the work</a>
+<canvas id="sheet" aria-hidden="true"></canvas>
+<header class="top">
+  <a class="brand" href="#top" aria-label="Georgio Abi Aad, home">Georgio&nbsp; Abi Aad</a>
+  <nav aria-label="Main"><a class="wide" href="#crewbay">Work</a><span class="etch"><a href="#replay" data-way aria-label="Replay"><b>Replay</b></a><a href="#trace" data-way aria-label="Trace"><b>Trace</b></a><a href="#listen" data-way aria-label="Listen"><b>Listen</b></a><a href="#install" data-way aria-label="Install"><b>Install</b></a><a href="#hardware" data-way aria-label="Hardware testing"><b>Hardware testing</b></a><a href="#delivery" data-way aria-label="Server room"><b>Server room</b></a><span class="run" aria-hidden="true"><i></i></span></span><a class="wide" href="#lab">Lab</a><a class="wide" href="#services">Services</a><a href="#contact">Contact</a><button class="menu-button" type="button" popovertarget="menu">Menu</button></nav>
+</header>
+<div id="menu" popover aria-label="Everything on this page">
+  <button class="menu-button" type="button" popovertarget="menu" popovertargetaction="hide">Close</button>
+  <ul><li><a href="#crewbay">CrewBay</a><span class="floors"><a href="#replay">Replay</a><a href="#trace">Trace</a><a href="#listen">Listen</a><a href="#install">Install</a></span></li><li><a href="#hardware">Hardware testing</a></li><li><a href="#delivery">Server room</a></li><li><a href="#lab">The Lab</a></li><li><a href="#all">All eleven demos</a></li></ul>
+  <ul><li><a href="#services">Services</a></li><li><a href="#about">About</a></li><li><a href="#faq">Questions</a></li><li><a href="#contact">Contact</a></li></ul>
+</div>
+<button class="loupe off" type="button" aria-label="Magnifying glass"><span class="brass" aria-hidden="true"></span></button>
+<fieldset class="glass"><legend>What the glass shows</legend>
+  <label><input type="radio" name="glass" value="0" autocomplete="off"><span>Day</span></label><label><input type="radio" name="glass" value="1" autocomplete="off"><span>Blueprint</span></label><label><input type="radio" name="glass" value="2" checked autocomplete="off"><span>Night</span></label>
+</fieldset>
+
+<main id="top">
+  <section class="act" data-act="open" style="--n: 240" aria-label="Introduction">
+    <div class="hero">
+      <picture><source media="(max-aspect-ratio: 86/100)" srcset="./assets/first-tall-Btjf91lg.webp"><img class="pencil" src="./assets/first-wide-Rr8yCKiF.webp" alt="" fetchpriority="high" width="1000" height="1000"></picture><i class="ember" aria-hidden="true"></i><img class="stood" src="./assets/machine-nOy_vTP7.webp" alt="" width="1000" height="1000" loading="lazy">
+      <h1><span data-name>Georgio</span> <span data-name>Abi&nbsp;Aad</span></h1>
+      <div class="intro keep">
+        <p><b>Full-stack software engineer.</b> I design, build and ship whole products.</p>
+        <p class="actions"><a class="button" href="#crewbay" data-ride>Step inside</a><span class="hint">or scroll<i aria-hidden="true"></i></span></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="act" data-act="crew" id="crewbay" style="--n: 176" aria-labelledby="crew-title"><span class="old" id="work"></span><span class="old" id="engineering"></span><span class="old" id="case-crewbay"></span>
+    <figure class="print"><img src="./assets/office-C9zQ2hEp.webp" alt="A small office at night where five robots work around a model railway. On the wall, two glowing cores named Claude and Codex, and a board that says Codex builds" width="1440" height="720" loading="lazy"></figure>
+    <div class="slip paper past">
+      <a class="key" href="#replay" data-way data-key><span class="cap">See how it works<svg viewBox="0 0 13 19" width="13" height="19" aria-hidden="true"><path d="M6.4 1.3C6.9 5.8 6 11.2 6.5 17M1.5 11.8c1.9 1.6 3.6 3.2 5 5.5 1.100-2.300 2.700-4.100 4.900-5.700"/></svg></span><i class="channel" aria-hidden="true"><b></b></i></a>
+      <div class="head"><h2 id="crew-title">CrewBay</h2><a class="text visit" href="https://crewbay.app/" target="_blank" rel="noopener">Visit CrewBay<span class="off-screen">, the real app, in a new tab</span><svg viewBox="0 0 11 11" width="11" height="11" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M1.500 9.500 9.300 1.700M3 1.500h6.500V8"/></svg></a></div>
+      <div class="about-crew"><p>AI coding agents work out of sight. I designed, built and shipped a Windows app that lets you watch, replay and direct them.</p><p class="small">The real app is out now. This office is an illustration of it, and no AI is running.</p><span data-media></span></div>
+      <div class="controls">
+        <div class="roles" role="group" aria-label="Who does what"><fieldset data-role="0"><legend>Plan</legend><label class="claude"><input type="radio" name="plan" value="0" checked autocomplete="off"><span>Claude</span></label><label class="codex"><input type="radio" name="plan" value="1" autocomplete="off"><span>Codex</span></label></fieldset><fieldset data-role="1"><legend>Build</legend><label class="claude"><input type="radio" name="build" value="0" autocomplete="off"><span>Claude</span></label><label class="codex"><input type="radio" name="build" value="1" checked autocomplete="off"><span>Codex</span></label></fieldset><fieldset data-role="2"><legend>Review</legend><label class="claude"><input type="radio" name="review" value="0" checked autocomplete="off"><span>Claude</span></label><label class="codex"><input type="radio" name="review" value="1" autocomplete="off"><span>Codex</span></label></fieldset></div>
+        <div class="run" hidden><p data-says aria-live="polite"></p><div class="reel"><button class="text" type="button" data-play>Pause</button><span class="scrub"><i aria-hidden="true"></i><input type="range" min="0" max="1000" step="1" value="0" data-scrub autocomplete="off" aria-label="Move through the task"></span></div></div>
+        <p class="actions"><button class="button" type="button" data-task="task">Start a crew</button><button class="text" type="button" data-task="fail">Make a check fail</button><button class="text" type="button" data-lights aria-pressed="false">Lights on</button></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="act" data-act="floors" style="--n: 340" aria-label="How CrewBay is built">
+    <article class="stop" id="replay" style="--at: .22"><h3><span>Replay</span></h3><p>Missed a step? Play the session back, like a music box. Scenario and replay tests check each release.</p><a class="key" href="#trace" data-way><span class="cap">Trace a task<svg viewBox="0 0 13 19" width="13" height="19" aria-hidden="true"><path d="M6.4 1.3C6.9 5.8 6 11.2 6.5 17M1.5 11.8c1.9 1.6 3.6 3.2 5 5.5 1.100-2.300 2.700-4.100 4.900-5.700"/></svg></span><i class="channel" aria-hidden="true"><b></b></i></a></article>
+    <article class="stop" id="trace" style="--at: .46"><h3><span>Trace</span></h3><p>Every agent, command and service is wired back to whatever started it, so you can always see why something is running.</p><a class="key" href="#listen" data-way><span class="cap">Listen in<svg viewBox="0 0 13 19" width="13" height="19" aria-hidden="true"><path d="M6.4 1.3C6.9 5.8 6 11.2 6.5 17M1.5 11.8c1.9 1.6 3.6 3.2 5 5.5 1.100-2.300 2.700-4.100 4.900-5.700"/></svg></span><i class="channel" aria-hidden="true"><b></b></i></a></article>
+    <article class="stop" id="listen" style="--at: .68"><h3><span>Listen</span></h3><p>I wrote a Node.js server that reads the logs already on the computer, in real time, like tape running past a reading head.</p><a class="key" href="#install" data-way><span class="cap">See it installed<svg viewBox="0 0 13 19" width="13" height="19" aria-hidden="true"><path d="M6.4 1.3C6.9 5.8 6 11.2 6.5 17M1.5 11.8c1.9 1.6 3.6 3.2 5 5.5 1.100-2.300 2.700-4.100 4.900-5.700"/></svg></span><i class="channel" aria-hidden="true"><b></b></i></a></article>
+    <article class="stop" id="install" style="--at: .895"><h3><span>Install</span></h3><p>It ships as a finished product: an Electron app with a Windows installer, automatic updates and a billing service for the Pro plan.</p><a class="key" href="#hardware" data-way><span class="cap">Follow the signal<svg viewBox="0 0 13 19" width="13" height="19" aria-hidden="true"><path d="M6.4 1.3C6.9 5.8 6 11.2 6.5 17M1.5 11.8c1.9 1.6 3.6 3.2 5 5.5 1.100-2.300 2.700-4.100 4.900-5.700"/></svg></span><i class="channel" aria-hidden="true"><b></b></i></a></article>
+  </section>
+
+  <section class="act" data-act="hardware" id="hardware" style="--n: 350" aria-labelledby="hw-title"><span class="old" id="case-hardware"></span>
+    <figure class="print"><img src="./assets/bench-UukS0OvR.webp" alt="A test bench: a screen and a button on one side, a bridge in the middle, a small motor on the other side" width="1440" height="720" loading="lazy"></figure>
+    <div class="slip paper past">
+      <a class="key" href="#delivery" data-way><span class="cap">Visit the server room<svg viewBox="0 0 13 19" width="13" height="19" aria-hidden="true"><path d="M6.4 1.3C6.9 5.8 6 11.2 6.5 17M1.5 11.8c1.9 1.6 3.6 3.2 5 5.5 1.100-2.300 2.700-4.100 4.900-5.700"/></svg></span><i class="channel" aria-hidden="true"><b></b></i></a>
+      <h2 id="hw-title">Hardware testing</h2>
+      <ol class="steps" data-steps>
+        <li class="now"><b>App</b> <span>One press asks the motor for 40 turns a second.</span></li>
+        <li><b>.NET</b> <span>The request becomes an object with a place of its own.</span></li>
+        <li><b>C++</b> <span>A thin bridge presses it into the exact bytes the device expects.</span></li>
+        <li><b>Cable</b> <span>Eight wires carry the bytes across.</span></li>
+        <li><b>Device</b> <span>The motor closes up and spins. A sensor counts the turns.</span></li>
+        <li><b>Back to the app</b> <span>It measured 39.8. Close enough to 40, so the lamp turns green.</span></li>
+      </ol>
+      <div class="controls"><p class="actions"><button class="button" type="button" data-run="3.29:3.87:13">Run the test</button></p><p class="small"><b>My day job:</b> I write the C# and .NET apps, and their C++ bridges, that test hardware on production lines. This device and its numbers are made up.</p></div>
+    </div>
+  </section>
+
+  <section class="act" data-act="yard" id="delivery" style="--n: 220" aria-labelledby="yard-title"><span class="old" id="case-devops"></span>
+    <figure class="print"><img src="./assets/yard--GfeMopx.webp" alt="Four numbered server racks holding boxes marked v1, with glass pipes sharing requests between them" width="1440" height="720" loading="lazy"></figure>
+    <button class="rack-tag off" type="button"><i aria-hidden="true"></i><b>Pull out</b></button>
+    <div class="slip paper past bay">
+      <a class="key" href="#lab" data-way><span class="cap">Enter the Lab<svg viewBox="0 0 13 19" width="13" height="19" aria-hidden="true"><path d="M6.4 1.3C6.9 5.8 6 11.2 6.5 17M1.5 11.8c1.9 1.6 3.6 3.2 5 5.5 1.100-2.300 2.700-4.100 4.900-5.700"/></svg></span><i class="channel" aria-hidden="true"><b></b></i></a>
+      <div><h2 id="yard-title">Server room</h2><details class="more"><summary>Where I’ve done this</summary><p>On a microservice platform across Linux machines, I ran services and databases on Docker and Kubernetes, standardised deployments with Helm, and automated test, build and release in Azure DevOps. These racks are only a demonstration.</p></details></div>
+      <div class="state"><p class="printed">Eight copies on four servers. When one server goes, the others take over.</p><p class="copies" aria-hidden="true"><span><i class="up"></i><i class="up"></i><i class="up"></i><i class="up"></i><i class="up"></i><i class="up"></i><i class="up"></i><i class="up"></i></span><b>8</b> of 8 copies answering</p><p class="says" data-yard aria-live="polite">Pull a server out, or ship a new version. The service stays up.</p></div>
+      <div class="controls"><div class="servers" role="group" aria-label="Servers. Press to pull one out or put it back."><button type="button" data-server="0" aria-pressed="false" aria-label="Pull out server 1">1</button><button type="button" data-server="1" aria-pressed="false" aria-label="Pull out server 2">2</button><button type="button" data-server="2" aria-pressed="false" aria-label="Pull out server 3">3</button><button type="button" data-server="3" aria-pressed="false" aria-label="Pull out server 4">4</button></div><button class="button" type="button" data-ship>Ship a new version</button></div>
+    </div>
+  </section>
+
+  <section class="act" data-act="lab" id="lab" style="--n: 962" aria-labelledby="lab-title">
+    <div class="gallery off"><div class="room">
+      <h2 id="lab-title" class="off-screen">The Lab</h2>
+      <ol class="exhibits">
+      <li class="exhibit" data-x="ops"><a class="scene" href="./08-ops-worlds/" data-open="0" tabindex="-1" aria-hidden="true"><span class="melt"><img src="./assets/ops-BFmUAfKk.webp" data-film="ops" alt="" loading="lazy" decoding="async"></span></a>
+        <div class="label"><h3>Ops Worlds</h3><p>A self-directed demo: an airport at night. Zoom in, pause it or follow a plane.</p><a class="enter" href="./08-ops-worlds/" data-open="0">Open demo<span class="off-screen">: Ops Worlds</span></a></div></li>
+      <li class="exhibit" data-x="wave"><a class="scene" href="./02-living-backgrounds/" data-open="1" tabindex="-1" aria-hidden="true"><span class="melt"><img src="./assets/wave-CkW0Tcj9.webp" data-film="wave" alt="" loading="lazy" decoding="async"></span></a>
+        <div class="label"><h3>Living Backgrounds</h3><p>Strands of light that bend around your pointer.</p><a class="enter" href="./02-living-backgrounds/" data-open="1">Open demo<span class="off-screen">: Living Backgrounds</span></a></div></li>
+      <li class="exhibit" data-x="table"><a class="scene" href="./10-restaurant/" data-open="2" tabindex="-1" aria-hidden="true"><span class="melt"><img src="./assets/table-ElKE8cyU.webp" data-film="table" alt="" loading="lazy" decoding="async"></span></a>
+        <div class="label"><h3>Restaurant</h3><p>Scroll, and the table is served course by course.</p><a class="enter" href="./10-restaurant/" data-open="2">Open demo<span class="off-screen">: Restaurant</span></a></div></li>
+      <li class="exhibit" data-x="iso"><a class="scene" href="./07-iso-worlds/" data-open="3" tabindex="-1" aria-hidden="true"><span class="melt"><img src="./assets/iso-CjjMaMvV.webp" data-film="iso" alt="" loading="lazy" decoding="async"></span></a>
+        <div class="label"><h3>Iso Worlds</h3><p>Seven residents, one small outpost, from dawn to night.</p><a class="enter" href="./07-iso-worlds/" data-open="3">Open demo<span class="off-screen">: Iso Worlds</span></a></div></li>
+      <li class="exhibit" data-x="saas"><a class="scene" href="./09-saas-landing/" data-open="4" tabindex="-1" aria-hidden="true"><span class="tilt"><span class="melt"><img src="./assets/saas-CHERdREF.webp" data-film="saas" alt="" loading="lazy" decoding="async"></span></span></a>
+        <div class="label"><h3>SaaS Landing</h3><p>A product page that runs the workflow it sells.</p><a class="enter" href="./09-saas-landing/" data-open="4">Open demo<span class="off-screen">: SaaS Landing</span></a></div></li>
+      <li class="exhibit" data-x="sound"><a class="scene" href="./11-ecommerce/" data-open="5" tabindex="-1" aria-hidden="true"><span class="melt"><img src="./assets/sound-BFey31Gb.webp" data-film="sound" alt="" loading="lazy" decoding="async"></span></a>
+        <div class="label"><h3>E-commerce Product Page</h3><p>Scroll to take the speaker apart, piece by piece.</p><a class="enter" href="./11-ecommerce/" data-open="5">Open demo<span class="off-screen">: E-commerce Product Page</span></a></div></li>
+      <li class="exhibit" data-x="vault"><a class="scene" href="./04-playful-auth/" data-open="6" tabindex="-1" aria-hidden="true"><span class="melt"><img src="./assets/vault-kMJqscoB.webp" data-film="vault" alt="" loading="lazy" decoding="async"></span><span class="pip"><img src="./assets/pip-DO-NeLc7.webp" data-film="pip" alt="" loading="lazy" decoding="async"></span></a>
+        <div class="label"><h3>Playful Auth</h3><p>The vault opens once your password is good enough.</p><a class="enter" href="./04-playful-auth/" data-open="6">Open demo<span class="off-screen">: Playful Auth</span></a></div></li>
+      <li class="exhibit" data-x="dash"><a class="scene" href="./05-dashboards/" data-open="7" tabindex="-1" aria-hidden="true"><span class="tilt"><span class="melt"><img src="./assets/dash-DZUf5j9J.webp" data-film="dash" alt="" loading="lazy" decoding="async"></span></span></a>
+        <div class="label"><h3>Dashboards</h3><p>One live board, with the whole team’s cursors on it.</p><a class="enter" href="./05-dashboards/" data-open="7">Open demo<span class="off-screen">: Dashboards</span></a></div></li>
+      <li class="exhibit" data-x="aura"><a class="scene" href="./03-editorial/" data-open="8" tabindex="-1" aria-hidden="true"><span class="dusk"><img src="data:image/webp;base64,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" alt="" loading="lazy"></span><img class="house" src="./assets/house-TzO3gCKR.webp" alt="" loading="lazy" width="1200" height="655"></a>
+        <div class="label"><h3>Editorial</h3><p>A magazine page whose letters are full of sky.</p><a class="enter" href="./03-editorial/" data-open="8">Open demo<span class="off-screen">: Editorial</span></a></div></li>
+      <li class="exhibit" data-x="bloom"><a class="scene" href="./01-scroll-story/" data-open="9" tabindex="-1" aria-hidden="true"><span class="melt"><img src="./assets/bloom-Dj3KP4Ks.webp" data-film="bloom" alt="" loading="lazy" decoding="async"></span></a>
+        <div class="label"><h3>Scroll Story</h3><p>A flower opens as you scroll. The product is inside.</p><a class="enter" href="./01-scroll-story/" data-open="9">Open demo<span class="off-screen">: Scroll Story</span></a></div></li>
+      <li class="exhibit" data-x="net"><a class="scene" href="./06-node-networks/" data-open="10" tabindex="-1" aria-hidden="true"><span class="melt"><img src="./assets/net-D18cYbQo.webp" data-film="net" alt="" loading="lazy" decoding="async"></span></a>
+        <div class="label"><h3>Node Networks</h3><p>Send an agent some work and watch it travel.</p><a class="enter" href="./06-node-networks/" data-open="10">Open demo<span class="off-screen">: Node Networks</span></a></div></li>
+      </ol>
+      <canvas class="sky" aria-hidden="true"></canvas>
+      <nav class="thread" aria-label="The eleven experiments"><div class="turns"><button type="button" data-turn="-1">Previous</button><button type="button" data-turn="1">Next</button></div><ol><li><button type="button" data-to="0" aria-label="Ops Worlds, 1 of 11"></button></li><li><button type="button" data-to="1" aria-label="Living Backgrounds, 2 of 11"></button></li><li><button type="button" data-to="2" aria-label="Restaurant, 3 of 11"></button></li><li><button type="button" data-to="3" aria-label="Iso Worlds, 4 of 11"></button></li><li><button type="button" data-to="4" aria-label="SaaS Landing, 5 of 11"></button></li><li><button type="button" data-to="5" aria-label="E-commerce Product Page, 6 of 11"></button></li><li><button type="button" data-to="6" aria-label="Playful Auth, 7 of 11"></button></li><li><button type="button" data-to="7" aria-label="Dashboards, 8 of 11"></button></li><li><button type="button" data-to="8" aria-label="Editorial, 9 of 11"></button></li><li><button type="button" data-to="9" aria-label="Scroll Story, 10 of 11"></button></li><li><button type="button" data-to="10" aria-label="Node Networks, 11 of 11"></button></li><li class="run-light" aria-hidden="true"><span class="light"></span></li></ol><p><b>1</b> of 11</p><span class="ways"><a href="#all">See the list</a><a href="#services"><span class="long">What I can build</span><span class="short">Services</span></a></span></nav>
+      <p class="off-screen" data-room aria-live="polite"></p>
+    </div><canvas class="rim" aria-hidden="true"></canvas></div>
+  </section>
+
+  <div class="sheet paper">
+    <section id="all" class="block" aria-labelledby="all-title"><div class="lead"><h2 id="all-title">All eleven</h2><p>Demos I set myself, not client work. The brands, products and data are invented.</p></div>
+    <ul class="index">
+      <li id="work-08"><a href="./08-ops-worlds/" data-open="0"><b>Ops Worlds</b> <span>Explain complex operations through a world people can explore.</span><i data-thumb="08-ops-worlds"></i></a></li>
+      <li id="work-02"><a href="./02-living-backgrounds/" data-open="1"><b>Living Backgrounds</b> <span>A memorable first impression that responds to your visitors.</span><i data-thumb="02-living-backgrounds"></i></a></li>
+      <li id="work-10"><a href="./10-restaurant/" data-open="2"><b>Restaurant</b> <span>Bring your atmosphere online and make planning a visit effortless.</span><i data-thumb="10-restaurant"></i></a></li>
+      <li id="work-07"><a href="./07-iso-worlds/" data-open="3"><b>Iso Worlds</b> <span>Give visitors a hands-on way to explore your space or service.</span><i data-thumb="07-iso-worlds"></i></a></li>
+      <li id="work-09"><a href="./09-saas-landing/" data-open="4"><b>SaaS Landing</b> <span>Explain your product clearly and guide visitors toward a trial.</span><i data-thumb="09-saas-landing"></i></a></li>
+      <li id="work-11"><a href="./11-ecommerce/" data-open="5"><b>E-commerce Product Page</b> <span>Product pages that make people want to buy.</span><i data-thumb="11-ecommerce"></i></a></li>
+      <li id="work-04"><a href="./04-playful-auth/" data-open="6"><b>Playful Auth</b> <span>Give everyday sign-ins a little personality and clear feedback.</span><i data-thumb="04-playful-auth"></i></a></li>
+      <li id="work-05"><a href="./05-dashboards/" data-open="7"><b>Dashboards</b> <span>Make complex information easier to understand and act on.</span><i data-thumb="05-dashboards"></i></a></li>
+      <li id="work-03"><a href="./03-editorial/" data-open="8"><b>Editorial</b> <span>Turn your brand’s story into a page people want to read.</span><i data-thumb="03-editorial"></i></a></li>
+      <li id="work-01"><a href="./01-scroll-story/" data-open="9"><b>Scroll Story</b> <span>Product launches that tell a story as you scroll.</span><i data-thumb="01-scroll-story"></i></a></li>
+      <li id="work-06"><a href="./06-node-networks/" data-open="10"><b>Node Networks</b> <span>Show how your product, people or ideas connect at a glance.</span><i data-thumb="06-node-networks"></i></a></li>
+    </ul></section>
+
+    <section id="services" class="block" aria-labelledby="services-title"><div class="lead"><h2 id="services-title">What I can build for you</h2><p>One person for the interface, the backend and the deployment. Most projects get a fixed quote after a short conversation.</p></div>
+    <div class="services">
+      <article><div class="peek" role="img" tabindex="0" aria-label="Drawn: a page plan on a screen and a phone. Under the glass: the same page finished and working on both. Arrow keys move the glass."><img src="./assets/web-ink-BWBShjLT.webp" alt="" width="840" height="840" loading="lazy"><img class="real" src="./assets/web-real-DeHkNjOX.webp" alt="" width="840" height="840" loading="lazy"><i></i></div><h3>Web apps &amp; websites</h3><p>A site people can use on any screen, taken from first sketch to launch.</p><details class="more"><summary>What’s included</summary><p>Responsive front-end, APIs and database, sign-in and admin panel, hosting and domain setup. Try one: <a href="./08-ops-worlds/" data-open="0">Ops Worlds, my demo</a>.</p></details></article>
+      <article><div class="peek" role="img" tabindex="0" aria-label="Drawn: a program and a test device, both at zero. Under the glass: the device runs and both show 39.8. Arrow keys move the glass."><img src="./assets/desktop-ink--QWg7iUz.webp" alt="" width="840" height="840" loading="lazy"><img class="real" src="./assets/desktop-real-BF3bOm-c.webp" alt="" width="840" height="840" loading="lazy"><i></i></div><h3>.NET &amp; desktop systems</h3><p>A desktop tool that runs your equipment and shows you the result.</p><details class="more"><summary>What’s included</summary><p>WPF and C# apps, bridges to native C/C++ libraries, refactoring and tests, installers and updates. See <a href="#hardware">hardware testing</a>.</p></details></article>
+      <article><div class="peek" role="img" tabindex="0" aria-label="Drawn: a service between two lanes and a database. Under the glass: a question goes in, the record is found and the answer comes back. Arrow keys move the glass."><img src="./assets/backend-ink-m_1cuzhQ.webp" alt="" width="840" height="840" loading="lazy"><img class="real" src="./assets/backend-real-ClEg46OZ.webp" alt="" width="840" height="840" loading="lazy"><i></i></div><h3>Backends, APIs &amp; data</h3><p>Your apps ask a question and get the right answer back.</p><details class="more"><summary>What’s included</summary><p>REST APIs, sign-in, integrations, MySQL and MongoDB, background jobs. See <a href="#listen">the CrewBay server</a>.</p></details></article>
+      <article><div class="peek" role="img" tabindex="0" aria-label="Drawn: server racks on rails. Under the glass: the racks are running and work is arriving. Arrow keys move the glass."><img src="./assets/delivery-ink-gZ7Mu240.webp" alt="" width="600" height="600" loading="lazy"><img class="real" src="./assets/delivery-real-BvI6yGm_.webp" alt="" width="600" height="600" loading="lazy"><i></i></div><h3>DevOps &amp; delivery</h3><p>New versions are tested, built and released for you.</p><details class="more"><summary>What’s included</summary><p>Docker and Kubernetes, Helm charts, CI/CD pipelines, basic monitoring. See <a href="#delivery">the server room</a>.</p></details></article>
+    </div><p class="onward"><a class="key" href="#contact" data-way><span class="cap">Start a project<svg viewBox="0 0 13 19" width="13" height="19" aria-hidden="true"><path d="M6.4 1.3C6.9 5.8 6 11.2 6.5 17M1.5 11.8c1.9 1.6 3.6 3.2 5 5.5 1.100-2.300 2.700-4.100 4.900-5.700"/></svg></span><i class="channel" aria-hidden="true"><b></b></i></a></p></section>
+
+    <section id="process" class="block" aria-labelledby="process-title"><span class="old" id="approach"></span><h2 id="process-title">Drawn, built, running</h2>
+    <ol class="process">
+      <li><img src="./assets/pencil-D7CI_285.webp" alt="The machine as a pencil drawing" width="1170" height="1300" loading="lazy"><h3>Discover &amp; architect</h3><p>Understand the problem, agree on scope, and plan the architecture, data and design. You get a fixed quote split into milestones.</p></li>
+      <li><img src="./assets/ink-DIjULSqm.webp" alt="The same machine drawn in ink, with its shading" width="1170" height="1300" loading="lazy"><h3>Build &amp; test</h3><p>Ship in small, previewable steps with automated tests and clean, maintainable code. You review a live link after every milestone.</p></li>
+      <li><img src="./assets/brass-DTvBmFrQ.webp" alt="The same machine finished in brass, steel and colour, running" width="1170" height="1300" loading="lazy"><h3>Deploy &amp; support</h3><p>Set up CI/CD and hosting, polish across devices, and stay around after launch.</p></li>
+    </ol></section>
+
+    <section id="about" class="block about" aria-labelledby="about-title"><h2 id="about-title">Hi, I’m Georgio</h2>
+      <div><!-- Photo: set owner.photo in src/data/site.js and run scripts/page-c.py. --><p class="big">I’m a full-stack software engineer who cares about two things: software that keeps working, and interfaces people actually enjoy using.</p>
+      <p>My day job is production C#/.NET software that configures and tests hardware, including the bridges between .NET and native C/C++ libraries. Independently, I build web apps, backends and interactive websites, and I designed and shipped CrewBay, a desktop product, end to end.</p>
+      <p>That mix means you get one person who can design the interface, build the backend behind it, and set up the pipeline that deploys it.</p>
+      <p class="small">C#, .NET, WPF, C and C++, Node.js, JavaScript, Python, MySQL, MongoDB, Docker, Kubernetes, Helm, Azure DevOps, three.js, WebGL, GSAP.</p></div></section>
+
+    <section id="faq" class="block about" aria-labelledby="faq-title"><h2 id="faq-title">Before you ask</h2><div>
+      <details name="faq" open><summary>Do you work fixed-price or hourly?</summary><p>Both. Most projects are a fixed price split into milestones, so you know the total up front and only release payment as each part is delivered. Open-ended or ongoing work can be hourly.</p></details>
+      <details name="faq"><summary>Can you work with my existing code or stack?</summary><p>Yes. A lot of my work is extending, refactoring and stabilising existing systems, from web apps to C#/.NET desktop software. I read the code first and suggest the smallest safe change.</p></details>
+      <details name="faq"><summary>Do I own the code?</summary><p>Yes. You receive the full source code, any 3D or design source files, and the documentation needed to run and deploy it.</p></details>
+      <details name="faq"><summary>What happens after launch?</summary><p>Every project can include a support period after launch for fixes and small changes, agreed in the quote. Longer-term maintenance can continue hourly or on a retainer.</p></details>
+      <details name="faq"><summary>How do we start?</summary><p>Send a message on Upwork or by email with what you want to build. I reply with questions, a plan and a quote. Hiring through Upwork keeps payments protected for both of us.</p></details>
+    </div></section>
+  </div>
+
+  <section class="act dark" data-act="mark" id="contact" style="--n: 290" aria-labelledby="contact-title">
+    <figure class="print"><img src="./assets/mark-BE6dJA1V.webp" alt="The letters GA built from hundreds of upright blades, with a lime light as the full stop" width="1440" height="720" fetchpriority="low"></figure>
+    <div class="end">
+      <h2 id="contact-title">Have something to build?</h2>
+      <div><p><span class="availability">A web app, a .NET project, a backend, or a website that needs to stand out? I’m taking on client work. </span>Tell me what you want to build and I’ll reply with questions, a plan and a quote.</p>
+      <p class="actions"><a class="button lime" href="https://www.upwork.com/freelancers/~01d09e8e7c1f809bab" target="_blank" rel="noopener">Hire me on Upwork</a><a class="text" href="mailto:georgioabiaad@gmail.com?subject=Project%20inquiry%20from%20your%20portfolio">georgioabiaad@gmail.com</a></p></div>
+      <div class="side"><div class="turn"><button class="flip" type="button" data-home>Turn to reveal</button><label class="off-screen" for="side">Turn the letters</label><span class="arc"><input id="side" type="range" min="0" max="100" value="0" aria-valuetext="Straight on: the letters G A" data-side></span></div><button class="text" type="button" data-workings aria-expanded="false" aria-controls="workings">Show the workings</button></div>
+    </div>
+    <div class="workings" id="workings" hidden></div>
+  </section>
+</main><i class="pilot" aria-hidden="true"></i><p class="call" aria-hidden="true"><b></b><span></span></p>
+<div class="stage" role="dialog" aria-modal="true" hidden><button class="close" type="button">Back to the Lab</button><img class="still" alt=""><p class="off-screen" role="status"></p></div>
+</body>
+</html>
